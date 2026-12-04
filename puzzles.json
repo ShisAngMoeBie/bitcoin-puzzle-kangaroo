@@ -1,0 +1,79 @@
+{
+  "kangaroo_targets": [
+    {
+      "puzzle": 140,
+      "address": "1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo",
+      "btc": "14.0",
+      "start_dec": "696898287454081973172991196020261297061888",
+      "end_dec": "1393796574908163946345982392040522594123775",
+      "start_hex": "0x80000000000000000000000000000000000",
+      "end_hex": "0xfffffffffffffffffffffffffffffffffff",
+      "pubkey_compressed": "031f6a332d3c5c4f2de2378c012f429cd109ba07d69690c6c701b6bb87860d6640",
+      "pubkey_verified": true,
+      "verification": "address_from_pubkey_bytes(pubkey) == address, checked locally with btc.py (see verify_pubkeys.py / TESTS.md)",
+      "pubkey_source": "btcpuzzlesearch.com/puzzle/140 (fetched 2026-11-10)",
+      "dp_bits_suggested": 32,
+      "expected_kangaroo_ops": "~2^70"
+    },
+    {
+      "puzzle": 145,
+      "address": "19GpszRNUej5yYqxXoLnbZWKew3KdVLkXg",
+      "btc": "14.5",
+      "start_dec": "22300745198530623141535718272648361505980416",
+      "end_dec": "44601490397061246283071436545296723011960831",
+      "start_hex": "0x1000000000000000000000000000000000000",
+      "end_hex": "0x1ffffffffffffffffffffffffffffffffffff",
+      "pubkey_compressed": "03afdda497369e219a2c1c369954a930e4d3740968e5e4352475bcffce3140dae5",
+      "pubkey_verified": true,
+      "verification": "address_from_pubkey_bytes(pubkey) == address, checked locally with btc.py (see verify_pubkeys.py / TESTS.md)",
+      "pubkey_source": "btcpuzzlesearch.com/puzzle/145 (fetched 2026-11-10)",
+      "dp_bits_suggested": 34,
+      "expected_kangaroo_ops": "~2^72.5"
+    },
+    {
+      "puzzle": 150,
+      "address": "1MUJSJYtGPVGkBCTqGspnxyHahpt5Te8jy",
+      "btc": "15.0",
+      "start_dec": "713623846352979940529142984724747568191373312",
+      "end_dec": "1427247692705959881058285969449495136382746623",
+      "start_hex": "0x20000000000000000000000000000000000000",
+      "end_hex": "0x3fffffffffffffffffffffffffffffffffffff",
+      "pubkey_compressed": "03137807790ea7dc6e97901c2bc87411f45ed74a5629315c4e4b03a0a102250c49",
+      "pubkey_verified": true,
+      "verification": "address_from_pubkey_bytes(pubkey) == address, checked locally with btc.py (see verify_pubkeys.py / TESTS.md)",
+      "pubkey_source": "btcpuzzlesearch.com/puzzle/150 (fetched 2026-11-10)",
+      "dp_bits_suggested": 36,
+      "expected_kangaroo_ops": "~2^75"
+    },
+    {
+      "puzzle": 155,
+      "address": "1AoeP37TmHdFh8uN72fu9AqgtLrUwcv2wJ",
+      "btc": "15.5",
+      "start_dec": "22835963083295358096932575511191922182123945984",
+      "end_dec": "45671926166590716193865151022383844364247891967",
+      "start_hex": "0x400000000000000000000000000000000000000",
+      "end_hex": "0x7ffffffffffffffffffffffffffffffffffffff",
+      "pubkey_compressed": "035cd1854cae45391ca4ec428cc7e6c7d9984424b954209a8eea197b9e364c05f6",
+      "pubkey_verified": true,
+      "verification": "address_from_pubkey_bytes(pubkey) == address, checked locally with btc.py (see verify_pubkeys.py / TESTS.md)",
+      "pubkey_source": "btcpuzzlesearch.com/puzzle/155 (fetched 2026-11-10)",
+      "dp_bits_suggested": 38,
+      "expected_kangaroo_ops": "~2^77.5"
+    },
+    {
+      "puzzle": 160,
+      "address": "1NBC8uXJy1GiJ6drkiZa1WuKn51ps7EPTv",
+      "btc": "16.0",
+      "start_dec": "730750818665451459101842416358141509827966271488",
+      "end_dec": "1461501637330902918203684832716283019655932542975",
+      "start_hex": "0x8000000000000000000000000000000000000000",
+      "end_hex": "0xffffffffffffffffffffffffffffffffffffffff",
+      "pubkey_compressed": "02e0a8b039282faf6fe0fd769cfbc4b6b4cf8758ba68220eac420e32b91ddfa673",
+      "pubkey_verified": true,
+      "verification": "address_from_pubkey_bytes(pubkey) == address, checked locally with btc.py (see verify_pubkeys.py / TESTS.md)",
+      "pubkey_source": "btcpuzzlesearch.com/puzzle/160 (fetched 2026-11-10)",
+      "dp_bits_suggested": 40,
+      "expected_kangaroo_ops": "~2^80"
+    }
+  ]
+}
