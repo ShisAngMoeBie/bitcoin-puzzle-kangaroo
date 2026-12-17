@@ -204,3 +204,9 @@ MARA Slipstream), never the public mempool.
 ## Project roadmap
 
 See `PROJECT.md` for hunt status, milestones, and next steps.
+
+## Join me — referrals & channels
+- 🩵 Muse.ai — invite code 4FYQ09: https://muse.ai
+- Orbinum ORB-LX55UZ: https://app.orbinum.network/community?ref=ORB-LX55UZ
+- Ammora ref 2li1au: https://ammora.org/waitlist?ref=2li1au
+- Website: https://shisangmoebie.github.io · Linktree: https://linktr.ee/ShisAngMoeBie · GitHub: https://github.com/ShisAngMoeBie · X: https://x.com/ShisAngMoeBie · Telegram: https://t.me/aicryptoagents
